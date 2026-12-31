@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tushar Masane | HPC, AI &amp; Linux Systems</title>
+<meta name="description" content="Tushar Masane’s portfolio of Linux clusters, Slurm scheduling, infrastructure monitoring and automated troubleshooting.">
+<script defer src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<svg aria-hidden="true" class="icon-definitions">
+<symbol id="github" viewBox="0 0 24 24"><path d="M9 22v-4c-4 1-4-2-6-2m12 6v-4a4 4 0 0 0-1-3c4-.5 7-2 7-7a5 5 0 0 0-1.5-3.5 5 5 0 0 0-.2-4L15 2a13 13 0 0 0-6 0L4.7.5a5 5 0 0 0-.2 4A5 5 0 0 0 3 8c0 5 3 6.5 7 7a4 4 0 0 0-1 3"/></symbol>
+<symbol id="linkedin" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7m0-11v.4M11 17v-7m0 3a3 3 0 0 1 6 0v4"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+</svg>
+<header>
+<div class="wrap bar flex items-center justify-between">
+<a class="brand" href="#top" aria-label="Tushar Masane home"><span>&gt;_</span><b>Tushar Masane</b></a>
+<nav id="nav" aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<a class="btn resume" download="Tushar_Masane_Resume.pdf" href="resume.pdf"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download Resume</a>
+
+</div>
+</header>
+<main>
+<div class="hero">
+<canvas aria-hidden="true"></canvas>
+<div class="wrap intro"><div class="bio">
+<div class="status">Open to opportunities · Pune, India</div>
+<h1>Tushar Masane<span>.</span></h1>
+<div class="role">HPC, AI &amp; Linux Systems Engineer</div>
+<p>I build Linux clusters, automate infrastructure tasks, and use metrics and logs to troubleshoot problems across local and cloud systems.</p>
+<div class="actions">
+<a class="btn primary" href="#projects">View Projects <svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+<a class="btn" href="https://github.com/Tusharmasane" target="_blank" rel="noopener noreferrer"><svg><use href="#github"/></svg>GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/tushar-masane/" target="_blank" rel="noopener noreferrer"><svg><use href="#linkedin"/></svg>LinkedIn</a>
+</div></div>
+<aside class="shell" aria-label="Interactive portfolio terminal">
+<div class="shellbar"><span class="lights" aria-hidden="true"></span>tushar@portfolio: ~<button type="button" id="clear" aria-label="Clear terminal">clear</button></div>
+<div class="console">
+<div id="log" role="log" aria-label="Terminal output" tabindex="0"><div><em>~ $</em> whoami</div><div>Tushar Masane · HPC &amp; Linux</div><div>Pune, Maharashtra, India</div>
+<div class="hint">Type <em>help</em> or choose a command below.</div></div>
+<form id="prompt"><label for="cmd">~ $</label><input id="cmd" aria-label="Enter a portfolio command" placeholder="Enter command" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="100" enterkeyhint="go"><button aria-label="Run command">↵</button></form>
+</div>
+<div class="shortcuts"><button>help</button><button>projects</button><button>skills</button><button>contact</button></div>
+</aside></div></div>
+<section id="about"><div class="wrap split">
+<div><span class="label">// 01</span><h2>About Me</h2><div class="row"><svg><use href="#pin"/></svg>Pune, Maharashtra, India</div></div>
+<div><p>I’m Tushar Masane, an MCA graduate with specialized training in high-performance computing and AI at C-DAC ACTS, Pune.</p>
+<p>I’m especially interested in how Linux systems work together, from scheduling parallel jobs with Slurm to deciding which service failures can be fixed automatically. I’m looking for an entry-level role in HPC-AI or Linux systems engineering.</p>
+<p>I also enjoy experimenting with Linux distributions and exploring system internals. Outside of computing, I enjoy photography and cooking.</p></div>
+</div></section>
+<section id="skills"><div class="wrap"><span class="label">// 02</span><h2>Technical Skills</h2>
+<div class="cards" id="skillsGrid"></div></div></section>
+<section id="projects"><div class="wrap"><span class="label">// 03</span><h2>Featured Projects</h2>
+<div class="filters" role="group" aria-label="Filter projects">
+<button aria-pressed="true" data-filter="all">All projects</button>
+<button aria-pressed="false" data-filter="hpc">HPC</button>
+<button aria-pressed="false" data-filter="data">Data &amp; AI</button>
+<button aria-pressed="false" data-filter="apps">Apps</button>
+</div><span class="sr-only" id="results" role="status"></span>
+<div class="cards projects grid gap-4 md:grid-cols-2">
+<!-- Replace the hybrid monitoring placeholder when the team repository is available. -->
+<a class="project flex flex-col transition-all duration-200" href="https://github.com/YOUR_USERNAME/REPO_NAME" target="_blank" rel="noopener noreferrer" data-category="hpc data" data-project="monitoring">
+<div class="art" aria-hidden="true"><svg viewBox="0 0 400 160"><rect class="accent" x="109" y="25" width="182" height="102" rx="9"/><path class="soft" d="M110 46h180M126 81h148M126 103h148M200 127v15m-30 0h60"/><path stroke-width="3" d="M123 90h23l14-25 18 43 24-54 16 36h20l10-15 9 15h20"/><path class="signal" d="M42 80h67m182 0h67"/><circle cx="42" cy="80" r="6"/><circle cx="358" cy="80" r="6"/><circle class="bright" cx="123" cy="36" r="3"/></svg></div>
+<h3>AI-Driven Hybrid Cluster Monitoring &amp; Automated Troubleshooting System</h3>
+<p>Our team brought cloud and on-premises monitoring together, automated disk cleanup and service recovery, and added approval steps for higher-risk fixes.</p>
+<div class="tags flex flex-wrap"><span>Prometheus</span><span>Grafana</span><span>Ansible</span><span>Python</span><span>FastAPI</span><span>TimescaleDB</span></div>
+<span class="repo">View Repo →</span></a>
+<a class="project flex flex-col transition-all duration-200" href="https://github.com/Tusharmasane/3-Node-Virtualized-HPC-Slurm-Cluster" target="_blank" rel="noopener noreferrer" data-category="hpc" data-project="cluster">
+<div class="art" aria-hidden="true"><svg viewBox="0 0 400 160"><path class="signal" d="M200 56v24M99 102V80h202v22"/><g transform="translate(158 18)"><rect class="accent" width="84" height="38" rx="6"/><path d="M0 19h84M10 10h24m-24 18h24"/><circle class="bright" cx="70" cy="10" r="3"/><circle class="bright" cx="70" cy="28" r="3"/></g><g transform="translate(57 102)"><rect class="accent" width="84" height="38" rx="6"/><path d="M0 19h84M10 10h24m-24 18h24"/><circle class="bright" cx="70" cy="10" r="3"/><circle class="bright" cx="70" cy="28" r="3"/></g><g transform="translate(259 102)"><rect class="accent" width="84" height="38" rx="6"/><path d="M0 19h84M10 10h24m-24 18h24"/><circle class="bright" cx="70" cy="10" r="3"/><circle class="bright" cx="70" cy="28" r="3"/></g><circle class="bright" cx="200" cy="80" r="4"/></svg></div>
+<h3>3-Node Virtualized HPC Slurm Cluster Deployment</h3>
+<p>I configured three Linux nodes with shared storage and centralized authentication so Slurm could schedule parallel workloads for benchmarking.</p>
+<div class="tags flex flex-wrap"><span>VMware</span><span>Ubuntu</span><span>Slurm</span><span>MUNGE</span><span>NFS</span><span>SSH</span></div>
+<span class="repo">View Repo →</span></a>
+<a class="project flex flex-col transition-all duration-200" href="https://github.com/Tusharmasane/3D_Heat_Diffusion_Solver" target="_blank" rel="noopener noreferrer" data-category="hpc" data-project="diffusion">
+<div class="art" aria-hidden="true"><svg viewBox="0 0 400 160"><path class="signal" d="M48 80h78m148 0h78"/><path transform="translate(200 73)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(183 81)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(166 89)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(149 97)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(217 81)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(200 89)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(183 97)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(166 105)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(234 89)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(217 97)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(200 105)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(183 113)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(251 97)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(234 105)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(217 113)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(200 121)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(200 54)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(183 62)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(166 70)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(149 78)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(217 62)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(200 70)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(183 78)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(166 86)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(234 70)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(217 78)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(200 86)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(183 94)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(251 78)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(234 86)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(217 94)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(200 102)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(200 35)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(183 43)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(166 51)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(149 59)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(217 43)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(200 51)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(183 59)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(166 67)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(234 51)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(217 59)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(200 67)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(183 75)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(251 59)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(234 67)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(217 75)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(200 83)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(200 16)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(183 24)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(166 32)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(149 40)" stroke="#77a9ff" fill="#77a9ff" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(217 24)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(200 32)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(183 40)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(166 48)" stroke="#a28af1" fill="#a28af1" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(234 32)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(217 40)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(200 48)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(183 56)" stroke="#ef87ad" fill="#ef87ad" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(251 40)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(234 48)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(217 56)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/><path transform="translate(200 64)" stroke="#ffba78" fill="#ffba78" fill-opacity=".22" stroke-width=".85" d="M0 0l15 7v16l-15 7-15-7V7ZM-15 7l15 7 15-7M0 14v16"/></svg></div>
+<h3>3D Heat Diffusion Solver</h3><p>I split a 3D grid across MPI processes to simulate heat flow. Each process computes interior points while exchanging boundary data with its neighbors.</p>
+<div class="tags"><span>C++17</span><span>OpenMPI</span><span>Slurm</span></div>
+<span class="repo">View Repo →</span></a>
+<a class="project flex flex-col transition-all duration-200" href="https://github.com/Tusharmasane/Smart_Waste_Management_System" target="_blank" rel="noopener noreferrer" data-category="data" data-project="waste">
+<div class="art" aria-hidden="true"><svg viewBox="0 0 400 160"><path class="soft" d="M80 38l80-17 80 19 80-17v99l-80 17-80-19-80 17ZM160 21v99m80-80v99"/><path class="signal" d="M107 100l46-37 57 45 82-50"/><g transform="translate(107 100)"><path fill="#153a33" d="M0 0Q-14-15-14-24a14 14 0 1 1 28 0Q14-15 0 0Z"/><circle class="bright" cy="-24" r="5"/></g><g transform="translate(210 108)"><path fill="#153a33" d="M0 0Q-14-15-14-24a14 14 0 1 1 28 0Q14-15 0 0Z"/><circle class="bright" cy="-24" r="5"/></g><g transform="translate(292 58)"><path fill="#153a33" d="M0 0Q-14-15-14-24a14 14 0 1 1 28 0Q14-15 0 0Z"/><circle class="bright" cy="-24" r="5"/></g></svg></div>
+<h3>Smart Waste Management System</h3><p>The dashboard maps bin fill levels, flags overflow risks and uses a random forest model to forecast bin fill levels for the next seven days.</p>
+<div class="tags"><span>Python</span><span>Flask</span><span>SQLite</span><span>Scikit-learn</span><span>Leaflet</span></div>
+<span class="repo">View Repo →</span></a>
+<a class="project flex flex-col transition-all duration-200" href="https://github.com/Tusharmasane/Order_Karo_App" target="_blank" rel="noopener noreferrer" data-category="apps" data-project="order">
+<div class="art" aria-hidden="true"><svg viewBox="0 0 400 160"><rect class="accent" x="161" y="11" width="78" height="138" rx="12"/><path d="M190 22h20m-18 116h16M178 59h7l7 31h25l6-23h-36"/><circle cx="196" cy="100" r="3"/><circle cx="214" cy="100" r="3"/><path class="signal" d="M80 80h81m78 0h81"/><path d="M58 72h26m-26 8h26m-26 8h26M315 80l8 8 15-17"/></svg></div>
+<h3>OrderKaro</h3><p>A mobile food ordering app that takes users from browsing restaurants and menus to managing a cart and checking out.</p>
+<div class="tags"><span>Flutter</span><span>Dart</span><span>Material 3</span></div>
+<span class="repo">View Repo →</span></a>
+<a class="project flex flex-col transition-all duration-200" href="https://github.com/Tusharmasane/ShopCentral---A-Business-Management-System" target="_blank" rel="noopener noreferrer" data-category="apps" data-project="shop">
+<div class="art" aria-hidden="true"><svg viewBox="0 0 400 160"><rect x="82" y="26" width="182" height="108" rx="8" class="accent"/><path class="soft" d="M83 48h180M97 36h17M104 116h116"/><path class="signal" d="M105 94l33-22 29 9 38-24"/><path stroke-width="10" d="M114 108v-6m28 6V86m28 22V94m28 14V78"/><path fill="#102530" d="M234 49h83v96l-10-6-10 6-11-6-10 6-10-6-11 6-11-6-10 6Z"/><path d="M249 68h33m-33 14h53m-53 14h53m-53 20h16m17 0h20"/></svg></div>
+<h3>ShopCentral</h3><p>Shop owners can manage products and customers, track sales on a dashboard and print GST invoices as PDFs.</p>
+<div class="tags"><span>PHP</span><span>MySQL</span><span>Dompdf</span></div>
+<span class="repo">View Repo →</span></a>
+</div></div></section>
+<section id="experience"><div class="wrap"><span class="label">// 04</span><h2>Experience &amp; Education</h2>
+<div class="history">
+<div><h3>Project Experience</h3>
+<div class="entry"><time>Team project</time><strong>Hybrid cluster monitoring</strong><p>Connected Linux nodes and cloud VMs using WireGuard and Tailscale. Centralized infrastructure logs with Loki and Promtail.</p></div>
+<div class="entry"><time>HPC deployment</time><strong>Slurm cluster administration</strong><p>Configured host networking, passwordless SSH, resource allocation and node health diagnostics.</p></div>
+<h3>Certifications</h3>
+<div class="entry"><time>2026</time><strong>SAP Certified Data Analyst</strong><p>SAP</p></div>
+<div class="entry"><time>2023</time><strong>PostgreSQL Certificate &amp; C++ Certificate</strong><p>IIT Bombay</p></div>
+</div>
+<div><h3>Education &amp; Training</h3>
+<div class="entry"><time>Dec 2026</time><strong>ACC-HPC-AI</strong><p>C-DAC ACTS, Pune</p></div>
+<div class="entry"><time>May 2026</time><strong>Master of Computer Application</strong><p>KDK College of Engineering, Nagpur</p></div>
+<div class="entry"><time>Jun 2023</time><strong>Bachelor of Computer Application</strong><p>Shri Shivaji Science College, Amravati</p></div>
+<div class="entry"><time>Feb 2020</time><strong>HSC</strong><p>Bhartiya Mahavidhyalaya, Morshi</p></div>
+</div></div></div></section>
+<section id="contact"><div class="wrap"><span class="label">// 05</span><h2>Get in Touch</h2>
+<div class="row"><svg><use href="#pin"/></svg>Pune, Maharashtra, India</div>
+<div class="links"><a href="mailto:tushar.masane2001@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></svg>tushar.masane2001@gmail.com</a>
+<a href="https://github.com/Tusharmasane" target="_blank" rel="noopener noreferrer"><svg><use href="#github"/></svg>GitHub</a><a href="https://www.linkedin.com/in/tushar-masane/" target="_blank" rel="noopener noreferrer"><svg><use href="#linkedin"/></svg>LinkedIn</a></div>
+</div></section>
+</main>
+<footer class="wrap"><span>© Tushar Masane</span><a href="#top">Back to top ↑</a></footer>
+<script src="script.js"></script>
+</body></html>
