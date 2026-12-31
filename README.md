@@ -1,7 +1,3 @@
-**[Visit my portfolio](https://tusharmasane.github.io/Portfolio/)** · [View my resume](./resume.pdf) · [Connect on LinkedIn](https://www.linkedin.com/in/tushar-masane/)
-
-I’m an MCA graduate based in Pune, India, with training in high-performance computing and AI at C-DAC ACTS. I build Linux clusters, run parallel workloads, and automate common infrastructure repairs. I’m looking for an entry-level role in HPC-AI or Linux systems engineering.
-
 ## Explore the portfolio
 
 Try the terminal on the [home page](https://tusharmasane.github.io/Portfolio/). Type `projects` to see my work, then use ↑ and ↓ to recall previous commands. On mobile, tap a command below the prompt.
